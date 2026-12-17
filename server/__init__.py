@@ -1,9 +1,5 @@
-from typing import Type
+from .addon import ClockifyAddon
 
-from ayon_server.addons import BaseServerAddon
-
-from .settings import ClockifySettings
-
-
-class ClockifyAddon(BaseServerAddon):
-    settings_model: Type[ClockifySettings] = ClockifySettings
+__all__ = (
+    "ClockifyAddon",
+)
